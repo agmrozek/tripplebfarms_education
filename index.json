@@ -280,6 +280,59 @@
         "Explain forage-based nutrition, digestive function, and feeding records.",
         "Connect health observation, biosecurity, reproduction, and recordkeeping in a herd stewardship plan."
       ]
+    },
+    {
+      "id": "herbalism-and-fungi-fundamentals",
+      "title": "Herbalism & Fungi Fundamentals",
+      "topic": "herbs",
+      "summary": "Five in-depth beginner lessons connecting herbalism, culinary fungi, woodland ecology, growing, and careful preparation in Michigan’s Upper Peninsula.",
+      "lesson_file": "lessons/herbalism-and-fungi-fundamentals/README.md",
+      "downloads": [
+        {
+          "label": "Lesson 1 — Foundations of Herbalism and Fungi (PDF)",
+          "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-01-foundations-of-herbalism-and-fungi.pdf",
+          "summary": "Build a practical learning plan, understand ingredient names and materials, evaluate traditional and scientific claims, and connect sourcing with farm ecology.",
+          "pages": 9
+        },
+        {
+          "label": "Lesson 2 — Fungi, Woodland Ecology, and Responsible Observation (PDF)",
+          "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-02-fungi-woodland-ecology-and-responsible-observation.pdf",
+          "summary": "Understand fungal life cycles and ecological relationships, keep useful woodland records, and plan responsible observation in the Upper Peninsula.",
+          "pages": 9
+        },
+        {
+          "label": "Lesson 3 — Growing Culinary Fungi and a Beginner Herb Garden (PDF)",
+          "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-03-growing-culinary-fungi-and-a-beginner-herb-garden.pdf",
+          "summary": "Plan a culinary mushroom kit, understand outdoor log projects, grow labeled culinary herbs, and use records to assess workload and outcomes.",
+          "pages": 9
+        },
+        {
+          "label": "Lesson 4 — Harvesting, Drying, and Kitchen Preparations (PDF)",
+          "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-04-harvesting-drying-and-kitchen-preparations.pdf",
+          "summary": "Follow ingredients from harvest to the kitchen, dry herbs, choose appropriate mushroom-preservation guidance, and understand preparation and storage limits.",
+          "pages": 9
+        },
+        {
+          "label": "Lesson 5 — Evidence, Safety, and a Responsible Home Apothecary (PDF)",
+          "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-05-evidence-safety-and-a-responsible-home-apothecary.pdf",
+          "summary": "Evaluate mushroom evidence and labels, prepare questions for health professionals, plan an exposure response, and complete a documented beginner project.",
+          "pages": 9
+        }
+      ],
+      "audience": "Beginning herbalists, gardeners, mushroom growers, and homesteaders in the Upper Peninsula and other northern climates.",
+      "overview": [
+        "Start a practical herbalism practice with a focus on fungi and the conditions around Raber Township, Michigan. Explore woodland ecology, reliable sourcing, culinary mushroom cultivation, herbs, kitchen preparation, and the difference between traditional uses and clinical evidence.",
+        "Each of the five separate PDFs is nine pages: an introduction and contents, seven substantive teaching pages, and linked references. The lessons include practical exercises, local planning examples, review questions, and answer guides. Editable lesson sources are preserved in the education repository.",
+        "Prepared with AI assistance and checked against cited Extension, public-agency, clinical-information, and research sources for this edition. This introductory course is not a clinical review, medical advice, wild-mushroom identification credential, or regulatory certification. Activities emphasize known culinary ingredients and observation; unfamiliar supplement use and wild-mushroom tasting are not required."
+      ],
+      "learning_objectives": [
+        "Create a traceable ingredient record and an achievable northern-climate learning plan.",
+        "Explain fungal life cycles and ecological roles without confusing observation with edible identification.",
+        "Plan a culinary mushroom kit and a small labeled herb garden.",
+        "Apply appropriate preparation, drying, labeling, and food-storage guidance.",
+        "Distinguish traditional use, laboratory findings, human evidence, and product-quality claims.",
+        "Prepare useful safety questions and complete a documented beginner project."
+      ]
     }
   ]
 }

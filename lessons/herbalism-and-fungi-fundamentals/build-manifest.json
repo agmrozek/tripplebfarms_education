@@ -1,0 +1,42 @@
+[
+  {
+    "number": 1,
+    "title": "Foundations of Herbalism and Fungi",
+    "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-01-foundations-of-herbalism-and-fungi.pdf",
+    "source": "lessons/herbalism-and-fungi-fundamentals/sources/lesson-01.md",
+    "pages": 9,
+    "words": 2431
+  },
+  {
+    "number": 2,
+    "title": "Fungi, Woodland Ecology, and Responsible Observation",
+    "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-02-fungi-woodland-ecology-and-responsible-observation.pdf",
+    "source": "lessons/herbalism-and-fungi-fundamentals/sources/lesson-02.md",
+    "pages": 9,
+    "words": 2320
+  },
+  {
+    "number": 3,
+    "title": "Growing Culinary Fungi and a Beginner Herb Garden",
+    "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-03-growing-culinary-fungi-and-a-beginner-herb-garden.pdf",
+    "source": "lessons/herbalism-and-fungi-fundamentals/sources/lesson-03.md",
+    "pages": 9,
+    "words": 2347
+  },
+  {
+    "number": 4,
+    "title": "Harvesting, Drying, and Kitchen Preparations",
+    "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-04-harvesting-drying-and-kitchen-preparations.pdf",
+    "source": "lessons/herbalism-and-fungi-fundamentals/sources/lesson-04.md",
+    "pages": 9,
+    "words": 2351
+  },
+  {
+    "number": 5,
+    "title": "Evidence, Safety, and a Responsible Home Apothecary",
+    "file": "lessons/herbalism-and-fungi-fundamentals/downloads/part-05-evidence-safety-and-a-responsible-home-apothecary.pdf",
+    "source": "lessons/herbalism-and-fungi-fundamentals/sources/lesson-05.md",
+    "pages": 9,
+    "words": 2377
+  }
+]
