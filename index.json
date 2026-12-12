@@ -228,6 +228,58 @@
         "Relate feeding needs to life stage, body condition, and actual intake.",
         "Work through supplement comparisons and a winter hay inventory example."
       ]
+    },
+    {
+      "id": "american-bison-fundamentals",
+      "title": "American Bison Fundamentals",
+      "topic": "animals",
+      "summary": "Five lessons exploring American bison history, biology, care, nutrition, and herd stewardship, with a northern-climate farming perspective.",
+      "lesson_file": "lessons/american-bison-fundamentals/README.md",
+      "downloads": [
+        {
+          "label": "Lesson 1 — History of the American Bison (PDF)",
+          "file": "lessons/american-bison-fundamentals/downloads/part-01-history-of-the-american-bison.pdf",
+          "summary": "Explore bison origins, grassland ecology, Indigenous relationships, population decline and recovery, and the place of bison in modern agriculture.",
+          "pages": 7
+        },
+        {
+          "label": "Lesson 2 — Bison Biology, Anatomy and Behavior (PDF)",
+          "file": "lessons/american-bison-fundamentals/downloads/part-02-bison-biology-anatomy-and-behavior.pdf",
+          "summary": "Study anatomy, growth, social behavior, communication, stress, and winter adaptations, with an emphasis on observing animals safely.",
+          "pages": 7
+        },
+        {
+          "label": "Lesson 3 — Raising and Caring for American Bison (PDF)",
+          "file": "lessons/american-bison-fundamentals/downloads/part-03-raising-and-caring-for-american-bison.pdf",
+          "summary": "Connect secure facilities, pasture management, shelter and water, daily observation, new arrivals, and emergency planning.",
+          "pages": 7
+        },
+        {
+          "label": "Lesson 4 — Bison Nutrition and Digestive Science (PDF)",
+          "file": "lessons/american-bison-fundamentals/downloads/part-04-bison-nutrition-and-digestive-science.pdf",
+          "summary": "Understand rumen function, forage testing, dry matter, nutrients, seasonal feeding, water access, and monitoring a feeding program.",
+          "pages": 7
+        },
+        {
+          "label": "Lesson 5 — Bison Health, Reproduction and Herd Management (PDF)",
+          "file": "lessons/american-bison-fundamentals/downloads/part-05-bison-health-reproduction-and-herd-management.pdf",
+          "summary": "Explore health observations, veterinary planning, biosecurity, reproduction, calving, recordkeeping, and long-term herd stewardship.",
+          "pages": 7
+        }
+      ],
+      "audience": "Beginning to intermediate learners, prospective bison keepers, and northern-climate farm stewards.",
+      "overview": [
+        "Explore American bison from their history and ecological relationships to the practical foundations of caring for a herd. The five lessons connect animal behavior, facilities, pasture, nutrition, and long-term stewardship.",
+        "Each lesson is a separate seven-page PDF with five topic sections, review questions, and suggested organizations for further reading. All materials are free to read, download, and print.",
+        "These theory-led lessons support independent study. As noted in the supplied PDFs, husbandry guidance does not replace site-specific veterinary or engineering advice, and reference links were not independently checked for this edition. The original PDF contents are preserved."
+      ],
+      "learning_objectives": [
+        "Describe bison history and their relationships with grasslands and Indigenous communities.",
+        "Recognize biological adaptations, social behavior, and seasonal changes.",
+        "Identify the foundations of secure facilities, reliable water, pasture planning, and daily care.",
+        "Explain forage-based nutrition, digestive function, and feeding records.",
+        "Connect health observation, biosecurity, reproduction, and recordkeeping in a herd stewardship plan."
+      ]
     }
   ]
 }
